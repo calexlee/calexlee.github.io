@@ -12,7 +12,7 @@
     "footer": "© 2027 Clifford Alexander Lee."
   },
   "contact": {
-    "email": "alee9903@gmail.com",
+    "emailParts": ["alee9903", "gmail", "com"],
     "linkedin": "https://www.linkedin.com/in/clifford-lee-cornell",
     "linkedinLabel": "linkedin.com/in/clifford-lee-cornell",
     "github": "https://github.com/calexlee",

@@ -292,8 +292,21 @@
     }, 2400);
   }
 
+  function getEmail() {
+    const c = state.profile && state.profile.contact;
+    if (!c || !Array.isArray(c.emailParts) || c.emailParts.length < 3) return '';
+    return c.emailParts[0] + String.fromCharCode(64) + c.emailParts.slice(1).join('.');
+  }
+
+  function openMailClient() {
+    const email = getEmail();
+    if (!email) return;
+    window.location.href = ['mail', 'to:'].join('') + email;
+  }
+
   function copyEmail(triggerEl) {
-    const email = state.profile.contact.email;
+    const email = getEmail();
+    if (!email) return;
     const onCopied = () => {
       document.querySelectorAll('#headerEmailBtn').forEach(btn => {
         btn.classList.add('is-copied');
@@ -478,11 +491,11 @@
           <button type="button" class="action-row-btn is-primary" data-open-resume>
             <span>Open Resume Quick-View</span><span>↗</span>
           </button>
-          <a class="action-row-btn" href="${escapeHtml(contact.resumeFile)}" download="${escapeHtml(contact.resumeFile)}">
+          <a class="action-row-btn" href="${escapeHtml(contact.resumeFile)}" download="${escapeHtml(contact.resumeFile)}" rel="noopener noreferrer nofollow">
             <span>Download ${escapeHtml(contact.resumeTitle)}</span><span>↓</span>
           </a>
           <button type="button" class="action-row-btn" data-copy-email>
-            <span>Copy ${escapeHtml(contact.email)}</span><span>⧉</span>
+            <span>Copy ${escapeHtml(getEmail())}</span><span>⧉</span>
           </button>
           <a class="action-row-btn" href="${escapeHtml(contact.linkedin)}" target="_blank" rel="noopener noreferrer">
             <span>LinkedIn</span><span>↗</span>
@@ -1130,7 +1143,7 @@
           <p class="ed-lead">${escapeHtml(p.identity.tagline)}</p>
           <div class="ed-hero-actions">
             <button type="button" class="ctrl-btn is-primary" data-open-resume>View Resume Quick-View</button>
-            <a class="ctrl-btn" href="${escapeHtml(p.contact.resumeFile)}" download="${escapeHtml(p.contact.resumeFile)}">Download ${escapeHtml(p.contact.resumeTitle)} ↓</a>
+            <a class="ctrl-btn" href="${escapeHtml(p.contact.resumeFile)}" download="${escapeHtml(p.contact.resumeFile)}" rel="noopener noreferrer nofollow">Download ${escapeHtml(p.contact.resumeTitle)} ↓</a>
             <button type="button" class="ctrl-btn" data-copy-email>Copy Email</button>
           </div>
         </div>
@@ -1233,11 +1246,11 @@
           <button type="button" class="ed-contact-item" data-copy-email>
             <span>
               <span class="ed-contact-k">Email</span>
-              <span class="ed-contact-v">${escapeHtml(p.contact.email)}</span>
+              <span class="ed-contact-v">${escapeHtml(getEmail())}</span>
             </span>
             <span class="mono-meta">Copy ⧉</span>
           </button>
-          <a class="ed-contact-item" href="${escapeHtml(p.contact.resumeFile)}" download="${escapeHtml(p.contact.resumeFile)}">
+          <a class="ed-contact-item" href="${escapeHtml(p.contact.resumeFile)}" download="${escapeHtml(p.contact.resumeFile)}" rel="noopener noreferrer nofollow">
             <span>
               <span class="ed-contact-k">Resume PDF</span>
               <span class="ed-contact-v">${escapeHtml(p.contact.resumeTitle)}</span>
@@ -1301,7 +1314,7 @@
       <header class="rs-header">
         <div class="rs-name">${escapeHtml(p.identity.fullName)}</div>
         <div class="rs-contact">
-          <a href="mailto:${escapeHtml(c.email)}">${escapeHtml(c.email)}</a>
+          <a href="#" data-mailto-email>${escapeHtml(getEmail())}</a>
           <span>|</span>
           <a href="${escapeHtml(c.linkedin)}" target="_blank" rel="noopener noreferrer">${escapeHtml(c.linkedinLabel)}</a>
           <span>|</span>
@@ -1399,6 +1412,14 @@
       const viewTab = target.closest('.view-tab[data-view]');
       if (viewTab) {
         setView(viewTab.getAttribute('data-view'));
+        return;
+      }
+
+      // Dynamic mail-client link (constructed only on click)
+      const mailtoLink = target.closest('[data-mailto-email]');
+      if (mailtoLink) {
+        e.preventDefault();
+        openMailClient();
         return;
       }
 
@@ -1622,6 +1643,11 @@
     }
 
     els.footerCopyright.textContent = state.profile.identity.footer;
+    const footerEmailBtn = document.getElementById('footerEmailBtn');
+    const resolvedEmail = getEmail();
+    if (footerEmailBtn && resolvedEmail) {
+      footerEmailBtn.textContent = resolvedEmail;
+    }
     buildNodeIndex(state.profile);
     renderResumeSheet();
     renderParseView();
