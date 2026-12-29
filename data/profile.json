@@ -1,0 +1,312 @@
+{
+  "identity": {
+    "wordmark": "C. Alex Lee",
+    "fullName": "Clifford Alexander Lee",
+    "role": "Software Engineer",
+    "specialization": "SQL Compilers, Query Languages & AI/Privacy Infrastructure",
+    "tagline": "Software engineer specializing in SQL compilers, query languages, and AI/privacy infrastructure at scale. Focused on systems performance, benchmarking, and AI-assisted developer tooling across Snowflake and Meta, while pursuing an M.S. in Artificial Intelligence at UT Austin.",
+    "location": "Menlo Park, CA",
+    "website": "https://www.calexlee.com",
+    "websiteLabel": "www.calexlee.com",
+    "photo": "profile.jpg",
+    "footer": "© 2027 Clifford Alexander Lee."
+  },
+  "contact": {
+    "email": "alee9903@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/clifford-lee-cornell",
+    "linkedinLabel": "linkedin.com/in/clifford-lee-cornell",
+    "github": "https://github.com/calexlee",
+    "githubLabel": "github.com/calexlee",
+    "resumeFile": "calexlee_resume.pdf",
+    "resumeTitle": "calexlee_resume.pdf"
+  },
+  "atAGlance": [
+    { "label": "Current Role", "value": "Snowflake · SQL & Agentic DB Systems" },
+    { "label": "Graduate Study", "value": "UT Austin · M.S. in AI (Exp. 2027)" },
+    { "label": "Focus Areas", "value": "SQL Compilers, Systems, AI/Privacy Infra" },
+    { "label": "Prior", "value": "Meta · Facebook · Microsoft" }
+  ],
+  "tokens": [
+    {
+      "id": "BENCH",
+      "lexeme": "BENCH",
+      "category": "Systems",
+      "nodeId": "ws-interactive-bench",
+      "note": "Containerized benchmarking & Interactive DDL"
+    },
+    {
+      "id": "GRAMMAR",
+      "lexeme": "GRAMMAR",
+      "category": "Compilers",
+      "nodeId": "ws-parser-tooling",
+      "note": "10 min → 40s compile time & CI gates"
+    },
+    {
+      "id": "CHECK",
+      "lexeme": "CHECK",
+      "category": "Compilers",
+      "nodeId": "ws-check-constraints",
+      "note": "Bulk/streaming ingestion & transactional validation"
+    },
+    {
+      "id": "HOF",
+      "lexeme": "HOF",
+      "category": "Compilers",
+      "nodeId": "ws-hof-privacy",
+      "note": "Complex-type HOFs & zero-data-retention redaction"
+    },
+    {
+      "id": "XMLA",
+      "lexeme": "XMLA",
+      "category": "Systems",
+      "nodeId": "ws-xmla-semantic",
+      "note": "Semantic View integration & endpoint guardrails"
+    },
+    {
+      "id": "AI_INFRA",
+      "lexeme": "AI_INFRA",
+      "category": "AI / ML",
+      "nodeId": "exp-meta",
+      "note": "FTC model enforcement & sensitive asset pipelines"
+    },
+    {
+      "id": "MSAI",
+      "lexeme": "MSAI",
+      "category": "AI / ML",
+      "nodeId": "edu-utaustin",
+      "note": "UT Austin M.S. in Artificial Intelligence"
+    },
+    {
+      "id": "EMIT",
+      "lexeme": "EMIT",
+      "category": "Output",
+      "nodeId": "emit-contact",
+      "note": "Contact channels & calexlee_resume.pdf"
+    }
+  ],
+  "experience": [
+    {
+      "id": "exp-snowflake",
+      "company": "Snowflake",
+      "title": "Software Engineer (SQL - Query Language and Agentic Database Systems)",
+      "shortTitle": "Software Engineer · SQL & Agentic DB",
+      "period": "2025 – Current",
+      "location": "Menlo Park, CA",
+      "domains": ["Compilers", "Systems", "AI / ML"],
+      "typeAnnotation": ": Runtime<SQL, AgenticDB>",
+      "astKind": "RoleStmt",
+      "astSymbol": "Snowflake",
+      "summary": "Building SQL compiler infrastructure, language features, benchmarking platforms, and AI-assisted developer tooling across Snowflake's query engine and Interactive database systems.",
+      "timeline": { "start": 2025.0, "end": 2027.0, "durationLabel": "2025 – Current" },
+      "workstreams": [
+        {
+          "id": "ws-interactive-bench",
+          "index": "01",
+          "title": "Interactive & Benchmarking Platform",
+          "shortTitle": "Interactive & Benchmarking",
+          "astSymbol": "interactive_bench",
+          "astKind": "FeatureStmt",
+          "typeAnnotation": ": Systems<Bench, DDL>",
+          "domains": ["Systems", "AI / ML"],
+          "period": "2025 – Current",
+          "location": "Menlo Park, CA",
+          "summary": "Containerized, self-service benchmarking platform for Interactive paired with an AI-assisted generalized benchmarking tool and core Interactive DDL.",
+          "bullets": [
+            "Engineered a containerized, self-service benchmarking platform for Interactive with automated provisioning, telemetry, and cancellation.",
+            "Built an AI-assisted generalized benchmarking tool to streamline repeatable performance evaluation across workloads.",
+            "Implemented core Interactive DDL, access-control privileges, and observability views."
+          ],
+          "metrics": ["Self-service provisioning", "AI-assisted runner"],
+          "timeline": { "start": 2025.55, "end": 2027.0, "durationLabel": "Active" }
+        },
+        {
+          "id": "ws-parser-tooling",
+          "index": "02",
+          "title": "SQL Parser & Compiler Tooling",
+          "shortTitle": "SQL Parser & Tooling",
+          "astSymbol": "parser_tooling",
+          "astKind": "FeatureStmt",
+          "typeAnnotation": ": Compilers<Grammar, CI>",
+          "domains": ["Compilers", "AI / ML"],
+          "period": "2025 – Current",
+          "location": "Menlo Park, CA",
+          "summary": "Dramatically cut SQL grammar compile latency and introduced automated regression gates and AI-powered review tooling for grammar changes.",
+          "bullets": [
+            "Reduced SQL grammar compile times from 10 minutes to 40 seconds, saving thousands of CI and engineering hours.",
+            "Built automated CI grammar-regression gates to catch breaking syntax and ambiguity changes before merge.",
+            "Created an AI-powered PR review bot tailored to SQL grammar changes."
+          ],
+          "metrics": ["10 min → 40s (15× faster)", "CI regression gates"],
+          "timeline": { "start": 2025.35, "end": 2026.95, "durationLabel": "10m → 40s" }
+        },
+        {
+          "id": "ws-check-constraints",
+          "index": "03",
+          "title": "CHECK Constraints",
+          "shortTitle": "CHECK Constraints",
+          "astSymbol": "check_constraints",
+          "astKind": "FeatureStmt",
+          "typeAnnotation": ": Compilers<DDL, Ingest>",
+          "domains": ["Compilers", "Systems"],
+          "period": "2025 – Current",
+          "location": "Menlo Park, CA",
+          "summary": "Extended declarative CHECK constraint enforcement across bulk and streaming ingestion pipelines with transactional validation.",
+          "bullets": [
+            "Extended CHECK constraint enforcement across COPY INTO for all file types and Snowpipe streaming ingestion.",
+            "Implemented ALTER TABLE ... CHECK ... VALIDATE with transactional consistency."
+          ],
+          "metrics": ["COPY INTO + Snowpipe", "Transactional VALIDATE"],
+          "timeline": { "start": 2025.2, "end": 2026.55, "durationLabel": "Ingestion + DDL" }
+        },
+        {
+          "id": "ws-hof-privacy",
+          "index": "04",
+          "title": "Higher-Order Functions & Query Privacy",
+          "shortTitle": "HOFs & Query Privacy",
+          "astSymbol": "hof_privacy",
+          "astKind": "FeatureStmt",
+          "typeAnnotation": ": Compilers<Types, Privacy>",
+          "domains": ["Compilers", "Systems"],
+          "period": "2025 – Current",
+          "location": "Menlo Park, CA",
+          "summary": "Expanded type coverage for Higher-Order Functions and hardened query privacy/redaction frameworks across nested execution paths.",
+          "bullets": [
+            "Expanded Higher-Order Function support across complex types, including OBJECT_FILTER and OBJECT_REDUCE.",
+            "Hardened query privacy and redaction frameworks with zero-data-retention controls and scoped error handling across nested execution paths."
+          ],
+          "metrics": ["OBJECT_FILTER / REDUCE", "Zero-data-retention"],
+          "timeline": { "start": 2025.0, "end": 2026.4, "durationLabel": "Types + Privacy" }
+        },
+        {
+          "id": "ws-xmla-semantic",
+          "index": "05",
+          "title": "XMLA & Semantic Views",
+          "shortTitle": "XMLA & Semantic Views",
+          "astSymbol": "xmla_semantic",
+          "astKind": "FeatureStmt",
+          "typeAnnotation": ": Systems<Semantic, API>",
+          "domains": ["Systems"],
+          "period": "2025 – Current",
+          "location": "Menlo Park, CA",
+          "summary": "Semantic View integration and connectivity guardrails for XMLA endpoints.",
+          "bullets": [
+            "Contributed to Semantic View integration and connectivity guardrails for XMLA endpoints."
+          ],
+          "metrics": ["Semantic Views", "Endpoint guardrails"],
+          "timeline": { "start": 2025.8, "end": 2026.7, "durationLabel": "Guardrails" }
+        }
+      ]
+    },
+    {
+      "id": "exp-meta",
+      "company": "Meta",
+      "title": "Software Engineer (AI Infrastructure)",
+      "shortTitle": "Software Engineer · AI Infrastructure",
+      "period": "2022 – 2024",
+      "location": "Menlo Park, CA",
+      "domains": ["AI / ML", "Systems"],
+      "typeAnnotation": ": Infra<MLPipeline, Privacy>",
+      "astKind": "RoleStmt",
+      "astSymbol": "Meta",
+      "summary": "Designed enforcement, privacy-review, and asset-lifecycle infrastructure safeguarding ML pipelines and sensitive AI data across Meta's main AI storage systems.",
+      "bullets": [
+        "Created the AI Publish Time Model Enforcement Framework (Python and PHP) tracking all AI models using sensitive data when publishing on the company's main ML pipeline, catching models not meeting FTC guidelines and increasing compliance metrics by 15%.",
+        "Implemented the AI Privacy Review Task Handler (Python and Java), detecting and assigning tasks to model owners with incomplete privacy tasks, removing duplicates from the system and streamlining the review process.",
+        "Built a fullstack service to manage, detect, and efficiently delete sensitive AI Assets across all key AI data storage systems, decreasing wasteful storage and enabling ML Engineers to quickly identify and resolve gaps across the company's AI Space."
+      ],
+      "metrics": ["+15% FTC compliance", "Python · PHP · Java"],
+      "timeline": { "start": 2022.5, "end": 2024.95, "durationLabel": "2022 – 2024" }
+    },
+    {
+      "id": "exp-facebook",
+      "company": "Facebook",
+      "title": "Software Engineering Intern (Reality Labs)",
+      "shortTitle": "SWE Intern · Reality Labs",
+      "period": "Fall 2021",
+      "location": "Menlo Park, CA",
+      "domains": ["AI / ML", "Systems"],
+      "typeAnnotation": ": Vision<Android, Kotlin>",
+      "astKind": "RoleStmt",
+      "astSymbol": "Facebook",
+      "summary": "Applied machine learning and computer vision on Portal hardware to improve hand-motion tracking and smart-camera framing.",
+      "bullets": [
+        "Created a Machine Learning and Computer Vision project for Portal (using Android and Kotlin frameworks) improving detection rate of hands and hand motions.",
+        "Improved cropping detection of faces to ensure they faced forward in the Portal Smart Camera."
+      ],
+      "metrics": ["Android · Kotlin", "Computer Vision"],
+      "timeline": { "start": 2021.7, "end": 2021.96, "durationLabel": "Fall 2021" }
+    },
+    {
+      "id": "exp-microsoft",
+      "company": "Microsoft",
+      "title": "Software Engineering Intern (Azure)",
+      "shortTitle": "SWE Intern · Azure",
+      "period": "Summer 2021",
+      "location": "Seattle, WA",
+      "domains": ["AI / ML", "Systems"],
+      "typeAnnotation": ": Cloud<AzureML, Analytics>",
+      "astKind": "RoleStmt",
+      "astSymbol": "Microsoft",
+      "summary": "Built ML forecasting and real-time analytics pipelines for Azure cloud buildout capacity planning.",
+      "bullets": [
+        "Produced a machine learning model using AzureML and Databricks to predict the time various buildout tasks take to complete, estimating total time of task lists for customers.",
+        "Integrated Azure Databricks notebooks with Cloud Capacity systems for real-time analytics of key tasks."
+      ],
+      "metrics": ["AzureML · Databricks", "Real-time analytics"],
+      "timeline": { "start": 2021.38, "end": 2021.65, "durationLabel": "Summer 2021" }
+    }
+  ],
+  "education": [
+    {
+      "id": "edu-utaustin",
+      "school": "University of Texas at Austin",
+      "shortSchool": "UT Austin",
+      "degree": "M.S. in Artificial Intelligence",
+      "fullDegree": "Master's in Artificial Intelligence",
+      "period": "August 2025 – Expected 2027",
+      "location": "Austin, TX",
+      "domains": ["AI / ML"],
+      "typeAnnotation": ": Degree<AI, Graduate>",
+      "astKind": "DegreeStmt",
+      "astSymbol": "UTAustin_MSAI",
+      "summary": "Graduate study in artificial intelligence pursued concurrently with full-time engineering at Snowflake, deepening theoretical and applied ML foundations.",
+      "timeline": { "start": 2025.62, "end": 2027.0, "durationLabel": "Aug 2025 – Exp. 2027" }
+    },
+    {
+      "id": "edu-cornell",
+      "school": "Cornell University",
+      "shortSchool": "Cornell",
+      "degree": "B.S. in Computer Science",
+      "fullDegree": "Bachelor's in Computer Science",
+      "period": "August 2018 – May 2022",
+      "location": "Ithaca, NY",
+      "domains": ["Compilers", "Systems", "AI / ML"],
+      "typeAnnotation": ": Degree<CS, Foundation>",
+      "astKind": "DegreeStmt",
+      "astSymbol": "Cornell_BSCS",
+      "summary": "Undergraduate foundation in computer science covering programming languages, systems architecture, algorithms, and machine learning.",
+      "timeline": { "start": 2018.62, "end": 2022.4, "durationLabel": "Aug 2018 – May 2022" }
+    }
+  ],
+  "skills": [
+    {
+      "category": "Languages",
+      "items": "Java, SQL, Python, PHP, C/C++, OCaml, MATLAB, JavaScript, HTML/CSS, R, Scala, Go, Kotlin"
+    },
+    {
+      "category": "Frameworks",
+      "items": "Hive, Presto, React, HackLang, Android, Node.js, OpenGL, Kubernetes, LibGDX, Spark, PyTorch"
+    },
+    {
+      "category": "Developer Tools / Products",
+      "items": "Snowflake, Git, Firebase, Heroku, VS Code, IntelliJ, Azure Machine Learning, Databricks"
+    }
+  ],
+  "semanticEdges": [
+    { "from": "ws-parser-tooling", "to": "ws-check-constraints", "label": "grammar → DDL" },
+    { "from": "ws-hof-privacy", "to": "exp-meta", "label": "privacy controls" },
+    { "from": "ws-interactive-bench", "to": "edu-utaustin", "label": "AI-assisted infra" },
+    { "from": "exp-microsoft", "to": "ws-interactive-bench", "label": "telemetry & forecasting" },
+    { "from": "edu-cornell", "to": "ws-parser-tooling", "label": "PL & compilers" }
+  ]
+}
