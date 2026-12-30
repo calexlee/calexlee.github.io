@@ -29,7 +29,7 @@
     nodesById: {},
     parseOrder: [],
     orchOrder: [],
-    view: 'parse',
+    view: 'editorial',
     parseStage: 'parse',
     orchSubView: 'dag',
     orchFilter: 'All',
@@ -352,7 +352,7 @@
   function readHashView() {
     const raw = (window.location.hash || '').replace(/^#/, '').toLowerCase();
     if (VIEWS.includes(raw)) return raw;
-    return 'parse';
+    return 'editorial';
   }
 
   function setView(view, updateHash = true) {
@@ -1395,7 +1395,7 @@
     els.themeToggleBtn.addEventListener('click', toggleTheme);
     els.brandWordmark.addEventListener('click', e => {
       e.preventDefault();
-      setView('parse');
+      setView('editorial');
     });
 
     els.sheetBackdrop.addEventListener('click', closeSheet);

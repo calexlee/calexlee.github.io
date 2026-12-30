@@ -47,11 +47,11 @@
   <!-- Persistent Header -->
   <header class="site-header">
     <div class="header-inner">
-      <a href="#parse" class="brand-wordmark" id="brandWordmark">C. Alex Lee</a>
+      <a href="#editorial" class="brand-wordmark" id="brandWordmark">C. Alex Lee</a>
 
       <!-- Desktop 3-way View Switcher -->
       <nav class="view-switcher" role="tablist" aria-label="Portfolio view mode" id="desktopViewSwitcher">
-        <button class="view-tab" type="button" role="tab" data-view="parse" aria-selected="true" aria-controls="view-parse" id="tab-desktop-parse">
+        <button class="view-tab" type="button" role="tab" data-view="parse" aria-selected="false" aria-controls="view-parse" id="tab-desktop-parse">
           <span>Parse Tree</span>
           <span class="view-key" aria-hidden="true">1</span>
         </button>
@@ -59,7 +59,7 @@
           <span>Orchestration</span>
           <span class="view-key" aria-hidden="true">2</span>
         </button>
-        <button class="view-tab" type="button" role="tab" data-view="editorial" aria-selected="false" aria-controls="view-editorial" id="tab-desktop-editorial">
+        <button class="view-tab" type="button" role="tab" data-view="editorial" aria-selected="true" aria-controls="view-editorial" id="tab-desktop-editorial">
           <span>Editorial</span>
           <span class="view-key" aria-hidden="true">3</span>
         </button>
@@ -141,17 +141,17 @@
     <!-- Mobile (< 960px) full-width 44px switcher bar -->
     <div class="mobile-switcher-bar">
       <nav class="view-switcher" role="tablist" aria-label="Portfolio view mode" id="mobileViewSwitcher">
-        <button class="view-tab" type="button" role="tab" data-view="parse" aria-selected="true" aria-controls="view-parse" id="tab-mobile-parse">Parse Tree</button>
+        <button class="view-tab" type="button" role="tab" data-view="parse" aria-selected="false" aria-controls="view-parse" id="tab-mobile-parse">Parse Tree</button>
         <button class="view-tab" type="button" role="tab" data-view="orchestration" aria-selected="false" aria-controls="view-orchestration" id="tab-mobile-orchestration">Orchestration</button>
-        <button class="view-tab" type="button" role="tab" data-view="editorial" aria-selected="false" aria-controls="view-editorial" id="tab-mobile-editorial">Editorial</button>
+        <button class="view-tab" type="button" role="tab" data-view="editorial" aria-selected="true" aria-controls="view-editorial" id="tab-mobile-editorial">Editorial</button>
       </nav>
     </div>
   </header>
 
   <!-- Main Workspace -->
   <main class="app-main" id="appMain">
-    <!-- View 1: Parse Tree (Default) -->
-    <section class="view-panel is-active" id="view-parse" role="tabpanel" aria-label="Parse Tree view">
+    <!-- View 1: Parse Tree -->
+    <section class="view-panel" id="view-parse" role="tabpanel" aria-label="Parse Tree view">
       <div class="workbench-layout">
         <div class="workbench-canvas-col" id="parseCanvasCol"></div>
         <aside class="inspector-pane" id="parseInspector" aria-label="Node inspector"></aside>
@@ -166,8 +166,8 @@
       </div>
     </section>
 
-    <!-- View 3: Editorial -->
-    <section class="view-panel" id="view-editorial" role="tabpanel" aria-label="Editorial view">
+    <!-- View 3: Editorial (Default) -->
+    <section class="view-panel is-active" id="view-editorial" role="tabpanel" aria-label="Editorial view">
       <div class="editorial-container" id="editorialRoot"></div>
     </section>
 
